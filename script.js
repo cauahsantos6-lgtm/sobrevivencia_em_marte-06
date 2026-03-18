@@ -1,4 +1,4 @@
-alert("olá cauã");
+alert("CONFLITO CAUÃ!")
 let pessoas = Number(prompt("Insira a quantidade de pessoas em marte:"));
 const consumoDiario = 15; // litros por pessoa.
 // consumo total é baseado na quantidade de pessoas multiplicado pelo consumo diário por pessoa.
